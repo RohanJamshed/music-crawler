@@ -1,0 +1,22 @@
+{
+  "collections": [
+    {
+      "name": "Relaxing Music",
+      "url": "https://archive.org/details/27-serbia",
+      "default_mood": "calm",
+      "genre": "instrumental"
+    },
+    {
+      "name": "Instrumental Music",
+      "url": "https://archive.org/details/as-09-especial-25",
+      "default_mood": "neutral",
+      "genre": "instrumental"
+    },
+    {
+      "name": "Ambient Music",
+      "url": "https://archive.org/details/athan_sound",
+      "default_mood": "calm",
+      "genre": "ambient"
+    }
+  ]
+}
